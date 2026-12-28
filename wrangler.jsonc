@@ -10,7 +10,7 @@
 		"run_worker_first": ["/"]
 	},
 	"vars": {
-		"ROUTE_ADDRESS": "ab.u7ne.com",
+		"ROUTE_ADDRESS": "support@u7ne.com",
 		"FORWARD_TO": "ab.u7ne.com",
 		"ALLOWED_SENDERS": "ab.u7ne.com"
 	},
